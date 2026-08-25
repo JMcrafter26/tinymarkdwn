@@ -85,7 +85,9 @@ But why not give TinyMarkDwn a [try](#installation) first?
 
 ## Online Demo
 
-You can try it here: [tinymarkdwn-editor](https://jmcrafter26.github.io/tinymarkdwn-editor/), it uses tinymarkdwn under the hood
+Check out the [tinymarkdwn-editor](https://jmcrafter26.github.io/tinymarkdwn-editor/) to see TinyMarkDwn in action!
+
+I'd love to see who else is using the library! If you've integrated it into your project, open an issue and I'll happily add you to the list.
 
 ## Sanitization
 
